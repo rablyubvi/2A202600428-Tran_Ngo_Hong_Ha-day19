@@ -1,0 +1,74 @@
+[
+  {
+    "question": "Who founded Google?",
+    "answer": "Larry Page and Sergey Brin"
+  },
+  {
+    "question": "Which company acquired YouTube?",
+    "answer": "Google"
+  },
+  {
+    "question": "Who is the CEO of Apple?",
+    "answer": "Tim Cook"
+  },
+  {
+    "question": "Which company was founded by Bill Gates?",
+    "answer": "Microsoft"
+  },
+  {
+    "question": "Where is Amazon headquartered?",
+    "answer": "Seattle"
+  },
+  {
+    "question": "Which company owns AWS?",
+    "answer": "Amazon"
+  },
+  {
+    "question": "Who founded the company that acquired YouTube?",
+    "answer": "Larry Page and Sergey Brin"
+  },
+  {
+    "question": "Which company is the parent of the company that owns AWS?",
+    "answer": "Amazon"
+  },
+  {
+    "question": "Who is the CEO of the company founded by Steve Jobs?",
+    "answer": "Tim Cook"
+  },
+  {
+    "question": "Which company acquired a video-sharing platform in 2006?",
+    "answer": "Google"
+  },
+  {
+    "question": "Who co-founded Microsoft?",
+    "answer": "Bill Gates and Paul Allen"
+  },
+  {
+    "question": "Which company produces the iPhone?",
+    "answer": "Apple"
+  },
+  {
+    "question": "Which company competes with Amazon in cloud computing?",
+    "answer": "Microsoft"
+  },
+  {
+    "question": "Who is the CEO of the company that acquired YouTube?",
+    "answer": "Sundar Pichai"
+  },
+  {
+    "question": "Which company is based in Cupertino?",
+    "answer": "Apple"
+  },
+  {
+    "question": "Who founded the company headquartered in Redmond?",
+    "answer": "Bill Gates and Paul Allen"
+  },
+  {
+    "question": "Which company owns the Windows operating system?",
+    "answer": "Microsoft"
+  },
+  {
+    "question": "Who is the CEO of the company that owns AWS?",
+    "answer": "Andy Jassy"
+  }
+]
