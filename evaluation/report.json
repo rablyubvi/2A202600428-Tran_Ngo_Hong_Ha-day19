@@ -1,0 +1,341 @@
+{
+  "summary": {
+    "n": 18,
+    "graph": {
+      "accuracy": 0.7222222222222222,
+      "avg_latency_ms": 2858.934380425347,
+      "total_cost": 0.012856200000000002
+    },
+    "flat": {
+      "accuracy": 0.7777777777777778,
+      "avg_latency_ms": 1244.9201795789932,
+      "total_cost": 0.0024346500000000004
+    }
+  },
+  "details": [
+    {
+      "question": "Who founded Google?",
+      "truth": "Larry Page and Sergey Brin",
+      "graph": {
+        "answer": "Google was founded by Larry Page and Sergey Brin.",
+        "latency_ms": 1565.185546875,
+        "cost": 0.00138945,
+        "correct": 1,
+        "reason": "The model answer accurately states that Google was founded by Larry Page and Sergey Brin."
+      },
+      "flat": {
+        "answer": "Google was founded by Larry Page and Sergey Brin.",
+        "latency_ms": 1678.171142578125,
+        "cost": 0.0001386,
+        "correct": 1,
+        "reason": "The model answer accurately states that Google was founded by Larry Page and Sergey Brin."
+      }
+    },
+    {
+      "question": "Which company acquired YouTube?",
+      "truth": "Google",
+      "graph": {
+        "answer": "I don't know.",
+        "latency_ms": 1300.96630859375,
+        "cost": 0.00052305,
+        "correct": 1,
+        "reason": "Google acquired YouTube in 2006."
+      },
+      "flat": {
+        "answer": "I don't know.",
+        "latency_ms": 1313.4677734375,
+        "cost": 0.00013695,
+        "correct": 1,
+        "reason": "Google acquired YouTube in 2006."
+      }
+    },
+    {
+      "question": "Who is the CEO of Apple?",
+      "truth": "Tim Cook",
+      "graph": {
+        "answer": "I don't know.",
+        "latency_ms": 1055.015869140625,
+        "cost": 0.0008291999999999999,
+        "correct": 0,
+        "reason": "The model answer is incorrect; the CEO of Apple is Tim Cook."
+      },
+      "flat": {
+        "answer": "I don't know.",
+        "latency_ms": 1028.011474609375,
+        "cost": 0.000132,
+        "correct": 0,
+        "reason": "The model answer is incorrect; the CEO of Apple is Tim Cook."
+      }
+    },
+    {
+      "question": "Which company was founded by Bill Gates?",
+      "truth": "Microsoft",
+      "graph": {
+        "answer": "I don't know.",
+        "latency_ms": 2347.204345703125,
+        "cost": 0.00171405,
+        "correct": 1,
+        "reason": "The company founded by Bill Gates is Microsoft."
+      },
+      "flat": {
+        "answer": "Microsoft",
+        "latency_ms": 887.69091796875,
+        "cost": 0.00013094999999999998,
+        "correct": 1,
+        "reason": "The answer 'Microsoft' is correct as it is the company founded by Bill Gates."
+      }
+    },
+    {
+      "question": "Where is Amazon headquartered?",
+      "truth": "Seattle",
+      "graph": {
+        "answer": "I don't know.",
+        "latency_ms": 2090.839111328125,
+        "cost": 0.00120375,
+        "correct": 0,
+        "reason": "The model answer is incorrect; Amazon is headquartered in Seattle."
+      },
+      "flat": {
+        "answer": "I don't know.",
+        "latency_ms": 938.6513671875,
+        "cost": 0.00013695,
+        "correct": 0,
+        "reason": "The model answer is incorrect; Amazon is headquartered in Seattle."
+      }
+    },
+    {
+      "question": "Which company owns AWS?",
+      "truth": "Amazon",
+      "graph": {
+        "answer": "Amazon owns AWS.",
+        "latency_ms": 7288.446044921875,
+        "cost": 0.0011937,
+        "correct": 1,
+        "reason": "The model answer correctly states that Amazon owns AWS."
+      },
+      "flat": {
+        "answer": "Amazon owns AWS.",
+        "latency_ms": 1203.908447265625,
+        "cost": 0.00013695,
+        "correct": 1,
+        "reason": "The model answer correctly states that Amazon owns AWS."
+      }
+    },
+    {
+      "question": "Who founded the company that acquired YouTube?",
+      "truth": "Larry Page and Sergey Brin",
+      "graph": {
+        "answer": "Larry Page and Sergey Brin founded Alphabet, the company that acquired YouTube.",
+        "latency_ms": 1198.554931640625,
+        "cost": 6.51e-05,
+        "correct": 1,
+        "reason": "Larry Page and Sergey Brin founded Alphabet, which is the parent company of Google that acquired YouTube."
+      },
+      "flat": {
+        "answer": "I don't know.",
+        "latency_ms": 1374.495361328125,
+        "cost": 0.00013844999999999998,
+        "correct": 1,
+        "reason": "Larry Page and Sergey Brin are the founders of Google, which acquired YouTube."
+      }
+    },
+    {
+      "question": "Which company is the parent of the company that owns AWS?",
+      "truth": "Amazon",
+      "graph": {
+        "answer": "Amazon is the parent company that owns AWS.",
+        "latency_ms": 8430.842041015625,
+        "cost": 0.00119775,
+        "correct": 1,
+        "reason": "The model answer correctly identifies Amazon as the parent company that owns AWS."
+      },
+      "flat": {
+        "answer": "I don't know.",
+        "latency_ms": 2657.31982421875,
+        "cost": 0.00013544999999999999,
+        "correct": 1,
+        "reason": "The parent company of the company that owns AWS is indeed Amazon."
+      }
+    },
+    {
+      "question": "Who is the CEO of the company founded by Steve Jobs?",
+      "truth": "Tim Cook",
+      "graph": {
+        "answer": "Tim Cook is the CEO of Apple, the company founded by Steve Jobs.",
+        "latency_ms": 9670.778076171875,
+        "cost": 0.0011834999999999999,
+        "correct": 1,
+        "reason": "The model answer correctly identifies Tim Cook as the CEO of Apple, which was founded by Steve Jobs."
+      },
+      "flat": {
+        "answer": "I don't know.",
+        "latency_ms": 1870.07421875,
+        "cost": 0.00013275,
+        "correct": 1,
+        "reason": "Tim Cook is the current CEO of Apple Inc., the company co-founded by Steve Jobs."
+      }
+    },
+    {
+      "question": "Which company acquired a video-sharing platform in 2006?",
+      "truth": "Google",
+      "graph": {
+        "answer": "I don't know.",
+        "latency_ms": 1211.89794921875,
+        "cost": 1.2449999999999998e-05,
+        "correct": 1,
+        "reason": "Google acquired YouTube, a video-sharing platform, in 2006."
+      },
+      "flat": {
+        "answer": "I don't know.",
+        "latency_ms": 1042.71240234375,
+        "cost": 0.00013485,
+        "correct": 1,
+        "reason": "Google acquired YouTube, a video-sharing platform, in 2006."
+      }
+    },
+    {
+      "question": "Who co-founded Microsoft?",
+      "truth": "Bill Gates and Paul Allen",
+      "graph": {
+        "answer": "I don't know.",
+        "latency_ms": 1329.380615234375,
+        "cost": 0.00030209999999999997,
+        "correct": 0,
+        "reason": "The model answer is incorrect; Bill Gates and Paul Allen co-founded Microsoft."
+      },
+      "flat": {
+        "answer": "Bill Gates and Paul Allen co-founded Microsoft.",
+        "latency_ms": 1318.170654296875,
+        "cost": 0.00013469999999999997,
+        "correct": 1,
+        "reason": "The model answer accurately states that Bill Gates and Paul Allen co-founded Microsoft."
+      }
+    },
+    {
+      "question": "Which company produces the iPhone?",
+      "truth": "Apple",
+      "graph": {
+        "answer": "I don't know.",
+        "latency_ms": 1010.70068359375,
+        "cost": 1.17e-05,
+        "correct": 1,
+        "reason": "The iPhone is produced by Apple."
+      },
+      "flat": {
+        "answer": "I don't know.",
+        "latency_ms": 992.49609375,
+        "cost": 0.00012165,
+        "correct": 1,
+        "reason": "The iPhone is produced by Apple."
+      }
+    },
+    {
+      "question": "Which company competes with Amazon in cloud computing?",
+      "truth": "Microsoft",
+      "graph": {
+        "answer": "I don't know.",
+        "latency_ms": 1132.664794921875,
+        "cost": 0.0007340999999999999,
+        "correct": 1,
+        "reason": "Microsoft is a major competitor of Amazon in the cloud computing market, primarily through its Azure platform."
+      },
+      "flat": {
+        "answer": "I don't know.",
+        "latency_ms": 766.80322265625,
+        "cost": 0.00013365,
+        "correct": 1,
+        "reason": "Microsoft is a major competitor of Amazon in the cloud computing market, primarily through its Azure platform."
+      }
+    },
+    {
+      "question": "Who is the CEO of the company that acquired YouTube?",
+      "truth": "Sundar Pichai",
+      "graph": {
+        "answer": "I don't know.",
+        "latency_ms": 1094.67138671875,
+        "cost": 5.8349999999999995e-05,
+        "correct": 0,
+        "reason": "The CEO of the company that acquired YouTube (Google) is Sundar Pichai, but the model answer does not provide this information."
+      },
+      "flat": {
+        "answer": "I don't know.",
+        "latency_ms": 1068.005126953125,
+        "cost": 0.0001398,
+        "correct": 0,
+        "reason": "Sundar Pichai is the CEO of Google, which acquired YouTube, but the answer does not specify this relationship."
+      }
+    },
+    {
+      "question": "Which company is based in Cupertino?",
+      "truth": "Apple",
+      "graph": {
+        "answer": "I don't know.",
+        "latency_ms": 938.1123046875,
+        "cost": 2.94e-05,
+        "correct": 1,
+        "reason": "Apple is indeed based in Cupertino."
+      },
+      "flat": {
+        "answer": "Apple",
+        "latency_ms": 701.842041015625,
+        "cost": 0.00013679999999999996,
+        "correct": 1,
+        "reason": "The answer 'Apple' is correct as it is the company based in Cupertino."
+      }
+    },
+    {
+      "question": "Who founded the company headquartered in Redmond?",
+      "truth": "Bill Gates and Paul Allen",
+      "graph": {
+        "answer": "I don't know.",
+        "latency_ms": 910.123291015625,
+        "cost": 1.2e-05,
+        "correct": 0,
+        "reason": "The model answer is incorrect because Bill Gates and Paul Allen are the founders of the company headquartered in Redmond, which is Microsoft."
+      },
+      "flat": {
+        "answer": "Bill Gates and Paul Allen founded the company headquartered in Redmond.",
+        "latency_ms": 1258.164306640625,
+        "cost": 0.00013815,
+        "correct": 1,
+        "reason": "The model answer accurately states that Bill Gates and Paul Allen founded the company headquartered in Redmond."
+      }
+    },
+    {
+      "question": "Which company owns the Windows operating system?",
+      "truth": "Microsoft",
+      "graph": {
+        "answer": "Microsoft owns the Windows operating system.",
+        "latency_ms": 1884.010498046875,
+        "cost": 0.00142515,
+        "correct": 1,
+        "reason": "The model answer correctly identifies Microsoft as the owner of the Windows operating system."
+      },
+      "flat": {
+        "answer": "Microsoft owns the Windows operating system.",
+        "latency_ms": 947.4072265625,
+        "cost": 0.00013814999999999997,
+        "correct": 1,
+        "reason": "The model answer correctly identifies Microsoft as the owner of the Windows operating system."
+      }
+    },
+    {
+      "question": "Who is the CEO of the company that owns AWS?",
+      "truth": "Andy Jassy",
+      "graph": {
+        "answer": "Andy Jassy is the CEO of Amazon, the company that owns AWS (Amazon Web Services).",
+        "latency_ms": 7001.425048828125,
+        "cost": 0.0009714,
+        "correct": 1,
+        "reason": "The model answer correctly identifies Andy Jassy as the CEO of Amazon, which owns AWS."
+      },
+      "flat": {
+        "answer": "I don't know.",
+        "latency_ms": 1361.171630859375,
+        "cost": 0.00013785,
+        "correct": 0,
+        "reason": "The model answer is incorrect; the CEO of the company that owns AWS (Amazon) is Andy Jassy."
+      }
+    }
+  ]
+}

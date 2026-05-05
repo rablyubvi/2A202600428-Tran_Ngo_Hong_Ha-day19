@@ -18,10 +18,10 @@ from evaluation.evaluator import RAGEvaluator
 from app.config import vector_store
 
 
-RUN_CRAWL = True
-RUN_EXTRACT = True
-RUN_BUILD_GRAPH = True
-RUN_BUILD_VECTOR = True
+RUN_CRAWL = False
+RUN_EXTRACT = False
+RUN_BUILD_GRAPH = False
+RUN_BUILD_VECTOR = False
 RUN_EVAL = True
 
 
